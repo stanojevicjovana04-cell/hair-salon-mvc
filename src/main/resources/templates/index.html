@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Hair Salon</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            margin:0;
+            padding:0;
+            background:#f4f4f4;
+        }
+
+        .navbar{
+            background:black;
+            color:white;
+            padding:20px;
+            text-align:center;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        .container{
+            width:80%;
+            margin:60px auto;
+            text-align:center;
+        }
+
+        .card{
+            background:white;
+            padding:50px;
+            border-radius:15px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            margin-bottom:20px;
+        }
+
+        p{
+            font-size:18px;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            margin:10px;
+            padding:15px 25px;
+            background:black;
+            color:white;
+            text-decoration:none;
+            border-radius:8px;
+            font-size:16px;
+        }
+
+        .btn:hover{
+            background:#333;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="navbar">
+    Hair Salon ✂️
+</div>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>Dobrodošli u Hair Salon</h1>
+
+        <p>
+            Online sistem za zakazivanje termina kod frizera.
+        </p>
+
+        <a th:href="@{/appointments/new}" class="btn">
+            Zakaži termin
+        </a>
+
+        <a th:href="@{/appointments}" class="btn">
+            Pregled termina
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
